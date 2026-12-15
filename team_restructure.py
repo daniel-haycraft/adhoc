@@ -58,43 +58,7 @@ TEAMS = {
 
 # Final main team for each person. Keys are HubSpot User IDs (not owner IDs).
 MEMBERS = {
-    ORIGINATION: {"10095452": "Zach Fuhriman"},
-    SALES_MGR: {"10997809": "Jakob Fuhriman"},
-    SALES_OPS: {"65137802": "Mike Kerr"},
-    SALES: {
-        "28170397": "Luis Cota",
-        "50861358": "Damian Acereto",
-        "69693966": "Gabrial Carter",
-        "27950268": "Ethan Bubel",
-        "78441603": "Erik Aguirre",
-        "74797925": "Edgar Castro",
-        "80168981": "Terry Lawson",
-        "97023259": "Alex Caamano",
-        "90257861": "Matthew Nicoll",
-        "80719570": "Darren Taylor",
-        "81909988": "Ty'Ell Thompson",
-    },
-    SALES_RR: {
-        "26278122": "Alex Klassen",
-        "81536414": "Zackary Weindorf",
-        "89702949": "Bill Sullivan",
-        "25798054": "Slaten Broyles",
-        "86264278": "Hayden Hillman",
-    },
-    LOA: {
-        "85587885": "Justin Phillips",
-        "77902149": "Anthony Vigil",
-        "54944594": "Tad Mattson",
-        "82935445": "Lily Ritchey",
-    },
-    OA_MGR: {"60727379": "Nemanja Dragojevic"},
-    OA: {
-        "80081675": "Ricardo Garcia",
-        "91260830": "Nathan Bass",
-        "93605199": "Alan Aguero",
-        "91931840": "Collin Campbell",
-        "94091044": "Diego Perez",
-    },
+    
 }
 
 # State teams the roster moves out of. Left in place, to deprecate by hand afterwards.
